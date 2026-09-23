@@ -1,4 +1,3 @@
-import sys
 import importlib.util
 import importlib.metadata
 import numpy as np
