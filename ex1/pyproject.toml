@@ -1,17 +1,16 @@
 [project]
-name = "ex1"
+name = "loading"
 version = "0.1.0"
-description = ""
+description = "Python Module 08 package manager"
 authors = [
     {name = "ttezcan",email = "ttezcan@student.42istanbul.com.tr"}
 ]
-requires-python = ">=3.12"
+requires-python = ">=3.12,<3.14"
 dependencies = [
-    "pandas (>=3.0.5,<4.0.0)",
-    "requests (>=2.34.2,<3.0.0)",
-    "matplotlib (>=3.11.1,<4.0.0)",
+    "pandas (>=3.0.6,<4.0.0)",
     "numpy (>=2.5.3,<3.0.0)",
-    "importlib (>=1.0.4,<2.0.0)"
+    "matplotlib (>=3.11.2,<4.0.0)",
+    "requests (>=2.34.2,<3.0.0)"
 ]
 
 
